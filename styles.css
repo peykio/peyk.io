@@ -451,11 +451,38 @@ a {
   }
 
   .hero-row,
-  .product,
   .footer-row,
   .footer-meta {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  /* No right-hand side to sit in, so the robot moves up beside the title */
+  .product {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 0 1rem;
+  }
+
+  .product > div {
+    display: contents;
+  }
+
+  .product p,
+  .product .button {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .product-cta svg {
+    grid-area: 2 / 2;
+    width: 4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .product .button {
+    margin-top: 1.5rem;
   }
 }
 
@@ -478,6 +505,11 @@ a {
 
   .hero {
     padding-top: 3rem;
+  }
+
+  /* Half of a phone screen is a thumbnail, so these go full width */
+  .case--small .poster {
+    width: auto;
   }
 
   .card {
