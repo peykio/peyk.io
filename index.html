@@ -298,6 +298,33 @@
         </div>
       </section>
 
+      <section class="section">
+        <div class="wrap">
+          <article class="product">
+            <div>
+              <p class="tag tag--yellow">Agents running inside your AWS account</p>
+              <h3>Hey, Sprocket!</h3>
+              <p>
+                Coding agents that investigate alerts, plan changes, open pull
+                requests, and review diffs with live production context. Code
+                and credentials never leave your accounts.
+              </p>
+            </div>
+            <div class="product-cta">
+              <svg viewBox="4 4 92 92" aria-hidden="true">
+                <path fill="var(--blue)" stroke="var(--ink)" stroke-width="5" d="M17.5 38.97L82.5 38.97L92.5 44.74L92.5 56.29L82.5 62.07L17.5 62.07L7.5 56.29L7.5 44.74Z" />
+                <path fill="var(--orange)" stroke="var(--ink)" stroke-width="5" d="M25 17.32L75 17.32L82.5 21.65L82.5 79.39L75 83.72L25 83.72L17.5 79.39L17.5 21.65Z" />
+                <path fill="var(--ink)" d="M27.5 24.54L72.5 24.54L75 25.98L75 57.74L72.5 59.18L27.5 59.18L25 57.74L25 25.98Z" />
+                <path fill="var(--yellow)" d="M37.5 33.2L40 34.64L40 49.07L37.5 50.52L35 49.07L35 34.64ZM62.5 33.2L65 34.64L65 49.07L62.5 50.52L60 49.07L60 34.64Z" />
+                <path fill="var(--yellow)" d="M25 66.4L30 66.4L30 69.28L25 69.28Z" />
+                <path fill="var(--ink)" d="M35 66.4L40 66.4L40 69.28L35 69.28ZM50 66.4L55 66.4L50 69.28ZM55 66.4L60 66.4L55 69.28ZM60 66.4L65 66.4L60 69.28ZM65 66.4L70 66.4L65 69.28ZM70 66.4L75 66.4L70 69.28ZM50 72.17L55 72.17L50 75.06ZM55 72.17L60 72.17L55 75.06ZM60 72.17L65 72.17L60 75.06ZM65 72.17L70 72.17L65 75.06ZM70 72.17L75 72.17L70 75.06Z" />
+              </svg>
+              <a class="button button--yellow" href="https://heysprocket.com/">Visit heysprocket.com</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <section id="services" class="section section--yellow">
         <div class="wrap">
           <h2><span>What we build</span></h2>
@@ -403,7 +430,7 @@
             </div>
           </article>
 
-          <article class="case case--flip">
+          <article class="case case--small">
             <figure class="poster">
               <svg viewBox="0 0 800 600" role="img" aria-label="Two clinical records compared field by field; five fields match automatically and two mismatches flow into a review queue">
 <defs><filter id="hs" x="-5%" y="-5%" width="115%" height="120%"><feDropShadow dx="6" dy="6" stdDeviation="0" flood-color="#262326"/></filter></defs>
@@ -457,31 +484,19 @@
 <text x="250" y="544" font-size="17" font-weight="700">Review queue</text>
 <text x="250" y="566" font-size="14">2 fields need a decision</text>
 </svg>
-              <figcaption>Field-by-field comparison with a review queue</figcaption>
             </figure>
             <div class="case-text">
-              <p class="tag tag--orange">Clinical research team</p>
               <h3>Clinical data validation</h3>
               <p>
-                The team was manually comparing clinical records across two
-                systems field by field. Discrepancies in diagnosis codes, date
-                formats, and medication entries delayed every data release.
-              </p>
-              <p>
-                We built a validation platform that pulls FHIR resources and
-                registry data, runs configurable transform and comparison
-                pipelines per field, and queues mismatches for human review.
-                Match rate statistics show which fields can move from manual
-                review to automatic over time.
-              </p>
-              <p class="outcome">
-                Data releases that took weeks of manual reconciliation now go
-                through a structured review queue.
+                A validation platform that pulls FHIR resources and registry
+                data, runs configurable transform and comparison pipelines per
+                field, and queues mismatches for review. Match rate statistics
+                show which fields can move from manual review to automatic.
               </p>
             </div>
           </article>
 
-          <article class="case">
+          <article class="case case--small">
             <figure class="poster">
               <svg viewBox="0 0 800 600" role="img" aria-label="A pathology report read by a language model into a structured record; each field has a confidence score and two low-confidence fields flow to a review queue">
 <defs><filter id="hs" x="-5%" y="-5%" width="115%" height="120%"><feDropShadow dx="6" dy="6" stdDeviation="0" flood-color="#262326"/></filter></defs>
@@ -540,31 +555,19 @@
 <text x="490" y="530" font-size="13">2 low-confidence fields</text>
 <path d="M236,180 C 330,130 480,90 558,145" stroke="#262326" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
 </svg>
-              <figcaption>Extraction with confidence scores and provenance</figcaption>
             </figure>
             <div class="case-text">
-              <p class="tag tag--yellow">Cancer research group</p>
               <h3>Document extraction with language models</h3>
               <p>
-                The group held years of pathology reports and clinic notes as
-                scanned PDFs. Registrars abstracted diagnosis, stage, and
-                treatment by hand, and the backlog grew faster than it was
-                cleared.
-              </p>
-              <p>
-                We built an extraction pipeline that reads each document with
-                a language model and writes structured fields against the
-                study schema. Low-confidence fields go to a review queue; the
-                rest are accepted automatically.
-              </p>
-              <p class="outcome">
-                Abstraction that took a registrar an afternoon per batch now
-                takes minutes, and every value can be traced to its source.
+                An extraction pipeline that reads pathology reports and clinic
+                notes with a language model and writes structured fields
+                against the study schema. Low-confidence fields go to a review
+                queue and the rest are accepted automatically.
               </p>
             </div>
           </article>
 
-          <article class="case case--flip">
+          <article class="case case--small">
             <figure class="poster">
               <svg viewBox="0 0 800 600" role="img" aria-label="A DICOM viewer showing a slice as an intensity grid with a segmented region and measurement, a stack of 120 slices, and a tag panel with patient identifiers removed">
 <defs><filter id="hs" x="-5%" y="-5%" width="115%" height="120%"><feDropShadow dx="6" dy="6" stdDeviation="0" flood-color="#262326"/></filter></defs>
@@ -726,26 +729,14 @@
 <text x="606" y="478" font-size="12">Instance</text>
 <text x="746" y="478" font-size="12" font-weight="600" text-anchor="end">57</text>
 </svg>
-              <figcaption>Series viewer with de-identified tags</figcaption>
             </figure>
             <div class="case-text">
-              <p class="tag tag--blue">Multi-site imaging study</p>
               <h3>DICOM imaging pipeline</h3>
               <p>
-                The study received scans with inconsistent headers, missing
-                series, and patient identifiers left in DICOM tags. Nothing
-                could be shared with analysts until each study was checked by
-                hand.
-              </p>
-              <p>
-                We built an ingest service that validates each series,
-                de-identifies tags and burned-in text, harmonizes protocol
-                names across sites, and indexes everything for search. A
-                browser viewer shows any slice with segmentation overlays.
-              </p>
-              <p class="outcome">
-                Scans from every site now flow through one pipeline, and
-                analysts find series by protocol instead of by folder.
+                An ingest service that validates each series, de-identifies
+                tags and burned-in text, harmonizes protocol names across
+                sites, and indexes everything for search. A browser viewer
+                shows any slice with segmentation overlays.
               </p>
             </div>
           </article>
