@@ -285,6 +285,43 @@ a {
   gap: 2.5rem;
 }
 
+/* Our own product: inverted so it reads apart from the client work */
+
+.product {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: 10px 10px 0 var(--orange);
+}
+
+.product h3 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+.product-cta {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.25rem;
+}
+
+.product-cta svg {
+  width: 6rem;
+}
+
+.product .tag {
+  color: var(--ink);
+}
+
+.product :focus-visible {
+  outline-color: var(--paper);
+}
+
 /* Case studies */
 
 .case {
@@ -298,8 +335,9 @@ a {
   margin-top: var(--gap);
 }
 
-.case--flip .poster {
-  order: 1;
+/* Half-size poster beside the text */
+.case--small {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
 }
 
 .case .poster svg {
@@ -408,8 +446,8 @@ a {
     gap: 2.5rem;
   }
 
-  .case--flip .poster {
-    order: 0;
+  .case--small .poster {
+    width: 50%;
   }
 
   .hero-row,
@@ -417,6 +455,34 @@ a {
   .footer-meta {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  /* No right-hand side to sit in, so the robot moves up beside the title */
+  .product {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 0 1rem;
+  }
+
+  .product > div {
+    display: contents;
+  }
+
+  .product p,
+  .product .button {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .product-cta svg {
+    grid-area: 2 / 2;
+    width: 4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .product .button {
+    margin-top: 1.5rem;
   }
 }
 
@@ -439,6 +505,11 @@ a {
 
   .hero {
     padding-top: 3rem;
+  }
+
+  /* Half of a phone screen is a thumbnail, so these go full width */
+  .case--small .poster {
+    width: auto;
   }
 
   .card {
