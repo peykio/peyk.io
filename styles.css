@@ -520,20 +520,9 @@ a {
     margin: -1.5rem -1.5rem 1.5rem;
   }
 
-  /* Scroll the browser sideways on phones, like the real thing */
-  .poster--hero {
-    overflow-x: auto;
-    padding-bottom: 8px;
-  }
-
+  /* Crop to the middle of the browser on phones so the labels stay readable */
   .poster--hero svg {
-    width: 960px;
-    aspect-ratio: auto;
-  }
-
-  .poster--hero figcaption {
-    position: sticky;
-    left: 0;
+    aspect-ratio: 1;
   }
 }
 
